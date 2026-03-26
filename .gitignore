@@ -16,3 +16,14 @@ log/
 
 # OS
 .DS_Store
+
+# Web UI artifacts
+web-ui/node_modules/
+web-ui/.next/
+web-ui/out/
+web-ui/output/
+web-ui/tmp/
+web-ui/data/
+web-ui/.playwright/
+web-ui/.playwright-cli/
+web-ui/*.tsbuildinfo
